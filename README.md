@@ -31,11 +31,11 @@ I'm The1111mp, fullstack developer with a focus on frontend. I love building uti
   <summary>:zap: Recent Github Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#565](https://github.com/1111mp/nvm-desktop/issues/565) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
-2. 🔒 Closed issue [#575](https://github.com/1111mp/nvm-desktop/issues/575) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
-3. 🗣 Commented on [#575](https://github.com/1111mp/nvm-desktop/issues/575#issuecomment-7472059298) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
-4. 🗣 Commented on [#565](https://github.com/1111mp/nvm-desktop/issues/565#issuecomment-7217171045) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
-5. 🗣 Commented on [#545](https://github.com/1111mp/nvm-desktop/issues/545#issuecomment-6821936897) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
+1. 🚀 Published release [Nestix v0.1.0](https://github.com/1111mp/nestix/releases/tag/v0.1.0) in [1111mp/nestix](https://github.com/1111mp/nestix)
+2. 🔒 Closed issue [#565](https://github.com/1111mp/nvm-desktop/issues/565) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
+3. 🔒 Closed issue [#575](https://github.com/1111mp/nvm-desktop/issues/575) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
+4. 🗣 Commented on [#575](https://github.com/1111mp/nvm-desktop/issues/575#issuecomment-7472059298) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
+5. 🗣 Commented on [#565](https://github.com/1111mp/nvm-desktop/issues/565#issuecomment-7217171045) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
 6. 🔒 Closed issue [#545](https://github.com/1111mp/nvm-desktop/issues/545) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
 7. 🗣 Commented on [#545](https://github.com/1111mp/nvm-desktop/issues/545#issuecomment-6820170867) in [1111mp/nvm-desktop](https://github.com/1111mp/nvm-desktop)
 8. 💪 Opened PR [#69](https://github.com/1111mp/synclan/pull/69) in [1111mp/synclan](https://github.com/1111mp/synclan)
