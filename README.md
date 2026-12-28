@@ -31,16 +31,16 @@ I'm The1111mp, fullstack developer with a focus on frontend. I love building uti
   <summary>:zap: Recent Github Activity</summary>
 
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#20](https://github.com/1111mp/nestix/pull/20) in [1111mp/nestix](https://github.com/1111mp/nestix)
-2. 💪 Opened PR [#20](https://github.com/1111mp/nestix/pull/20) in [1111mp/nestix](https://github.com/1111mp/nestix)
-3. 🎉 Merged PR [#19](https://github.com/1111mp/nestix/pull/19) in [1111mp/nestix](https://github.com/1111mp/nestix)
-4. 💪 Opened PR [#19](https://github.com/1111mp/nestix/pull/19) in [1111mp/nestix](https://github.com/1111mp/nestix)
-5. 🎉 Merged PR [#18](https://github.com/1111mp/nestix/pull/18) in [1111mp/nestix](https://github.com/1111mp/nestix)
-6. 💪 Opened PR [#18](https://github.com/1111mp/nestix/pull/18) in [1111mp/nestix](https://github.com/1111mp/nestix)
-7. 🎉 Merged PR [#17](https://github.com/1111mp/nestix/pull/17) in [1111mp/nestix](https://github.com/1111mp/nestix)
-8. 💪 Opened PR [#17](https://github.com/1111mp/nestix/pull/17) in [1111mp/nestix](https://github.com/1111mp/nestix)
-9. 🎉 Merged PR [#16](https://github.com/1111mp/nestix/pull/16) in [1111mp/nestix](https://github.com/1111mp/nestix)
-10. 💪 Opened PR [#16](https://github.com/1111mp/nestix/pull/16) in [1111mp/nestix](https://github.com/1111mp/nestix)
+1. 💪 Opened PR [#21](https://github.com/1111mp/nestix/pull/21) in [1111mp/nestix](https://github.com/1111mp/nestix)
+2. 🎉 Merged PR [#20](https://github.com/1111mp/nestix/pull/20) in [1111mp/nestix](https://github.com/1111mp/nestix)
+3. 💪 Opened PR [#20](https://github.com/1111mp/nestix/pull/20) in [1111mp/nestix](https://github.com/1111mp/nestix)
+4. 🎉 Merged PR [#19](https://github.com/1111mp/nestix/pull/19) in [1111mp/nestix](https://github.com/1111mp/nestix)
+5. 💪 Opened PR [#19](https://github.com/1111mp/nestix/pull/19) in [1111mp/nestix](https://github.com/1111mp/nestix)
+6. 🎉 Merged PR [#18](https://github.com/1111mp/nestix/pull/18) in [1111mp/nestix](https://github.com/1111mp/nestix)
+7. 💪 Opened PR [#18](https://github.com/1111mp/nestix/pull/18) in [1111mp/nestix](https://github.com/1111mp/nestix)
+8. 🎉 Merged PR [#17](https://github.com/1111mp/nestix/pull/17) in [1111mp/nestix](https://github.com/1111mp/nestix)
+9. 💪 Opened PR [#17](https://github.com/1111mp/nestix/pull/17) in [1111mp/nestix](https://github.com/1111mp/nestix)
+10. 🎉 Merged PR [#16](https://github.com/1111mp/nestix/pull/16) in [1111mp/nestix](https://github.com/1111mp/nestix)
   <!--END_SECTION:activity-->
 </details>
 
